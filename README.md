@@ -32,9 +32,9 @@ O projeto foi construído utilizando as principais ferramentas do ecossistema de
 ### 👥 Equipe
 
 Projeto desenvolvido por:
-* [Nome do Integrante 1](#)
-* [Nome do Integrante 2](#)
-* [Nome do Integrante 3](#)
+* [Thays](#)
+* [Paulo](#)
+* [Rodrigo](#)
 
 ### 🚀 Como executar o projeto
 
@@ -45,3 +45,7 @@ Projeto desenvolvido por:
 1. Clone este repositório:
    ```bash
    git clone https://github.com/rodrigowra/ProjetoFinal-G06
+
+2. Criar uma nova branch e selecionar/ativar a mesma:
+   ```bash
+   git switch -c sua-branch
