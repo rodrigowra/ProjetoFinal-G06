@@ -50,6 +50,3 @@ Projeto desenvolvido por:
    ```bash
    git switch -c sua-branch
 
-
-
-   teste
