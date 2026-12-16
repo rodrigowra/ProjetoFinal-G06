@@ -12,11 +12,12 @@ O projeto foi desenvolvido em um ambiente colaborativo, simulando um cenário re
 
 ### 🎯 Objetivos e Perguntas de Negócio
 
-A análise foi estruturada para responder a três perguntas de negócio fundamentais sobre o desempenho da equipe e dos canais de vendas:
+A análise foi estruturada para responder a quatro perguntas de negócio fundamentais sobre o desempenho da equipe e dos canais de vendas:
 
-1. **Receita por Região e Canal:** Qual é o faturamento total distribuído por cada região geográfica e por cada canal de vendas utilizado?
-2. **Taxa de Cancelamento:** Qual é a porcentagem de pedidos cancelados por cada vendedor, ajudando a identificar possíveis gargalos ou problemas na condução das vendas?
-3. **Taxa de Conversão:** Qual vendedor apresenta a melhor taxa de conversão? 
+1. **Faturamento por vendedor:** Qual é o faturamento total líquido de cada vendedor?
+2. **Faturamento por Região e vendedor:** Qual é o faturamento total por Região para cada vendedor?
+3. **Faturamento por Canal de Venda e vendedor:** Qual é o faturamento total por Canal de Venda para cada vendedor?
+4. **Taxa de Cancelamento:** Qual é a porcentagem de pedidos cancelados por cada vendedor, ajudando a identificar possíveis gargalos ou problemas na condução das vendas?
 
 
 #### 🛠️ Tecnologias e Ferramentas Utilizadas
@@ -49,3 +50,4 @@ Projeto desenvolvido por:
 2. Criar uma nova branch e selecionar/ativar a mesma:
    ```bash
    git switch -c sua-branch
+
